@@ -7,7 +7,6 @@ on:
       - main
   workflow_dispatch:
 
-# 避免多次部署同時修改同一個環境
 concurrency:
   group: production-deploy
   cancel-in-progress: false
@@ -39,5 +38,5 @@ jobs:
             -i ~/.ssh/id_ed25519 \
             -p "$SERVER_PORT" \
             "$SERVER_USER@$SERVER_HOST" \
-            "/var/www/myapp/deploy.sh"
+            "/var/www/AlusWeb/deploy.sh"
 
