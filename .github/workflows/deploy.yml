@@ -38,5 +38,5 @@ jobs:
             -i ~/.ssh/id_ed25519 \
             -p "$SERVER_PORT" \
             "$SERVER_USER@$SERVER_HOST" \
-            "/var/www/AlusWeb/deploy.sh"
+            "bash /var/www/AlusWeb/deploy.sh"
 
